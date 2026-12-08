@@ -14,6 +14,8 @@ jobs:
     steps:
       - name: Download project
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Check studio
         run: |
